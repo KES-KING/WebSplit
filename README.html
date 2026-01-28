@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WebSplit - README</title>
+  <style>
+    body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height: 1.5; margin: 24px; color: #111; }
+    h1, h2 { margin: 0.6em 0 0.4em; }
+    code { background: #f3f3f3; padding: 0.1em 0.3em; border-radius: 4px; }
+    ul { padding-left: 1.2em; }
+    .card { max-width: 900px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>WebSplit</h1>
+    <p>WebSplit, aynı ekranda birden fazla içeriği yan yana (veya alt alta) görüntülemek için tasarlanmış bir Windows uygulamasıdır. Amaç; tek bir ekranda web sayfaları, YouTube içerikleri ve (isteğe bağlı) uzak masaüstü (RDP) oturumlarını düzenli bir “grid” içinde birlikte kullanabilmektir.</p>
+
+    <h2>Neler Yapabilirsiniz?</h2>
+    <ul>
+      <li><b>Ekranı bölerek</b> birden fazla kutu oluşturabilir, her kutuda farklı içerik gösterebilirsiniz.</li>
+      <li>Kolonlar ekleyip her kolonun iç yerleşimini <b>Altlı Üstlü</b> veya <b>Yan Yana</b> olarak seçebilirsiniz.</li>
+      <li>Kutuların boyutlarını <b>sürükleyerek</b> ayarlayabilirsiniz (kolon genişlikleri ve kutu oranları).</li>
+      <li>Web kutularında normal web adresleri açabilirsiniz.</li>
+      <li>YouTube kutularında YouTube linki/ID ile video açabilirsiniz.</li>
+      <li>RDP kutularında uzak masaüstü bağlantısını uygulama içinde görüntüleyebilirsiniz.</li>
+      <li>İstediğiniz kutuyu <b>Grid</b> seçeneği ile ana ekranda gizleyebilir/gösterebilirsiniz.</li>
+      <li>Ayarları <code>.config</code> dosyasına <b>dışa aktarabilir</b> ve istediğiniz zaman <b>içe aktararak</b> geri yükleyebilirsiniz.</li>
+      <li>Kiosk kullanımına uygun şekilde tam ekranda çalıştırabilirsiniz.</li>
+    </ul>
+
+    <h2>Kısa Kullanım</h2>
+    <ol>
+      <li>Uygulamayı açın.</li>
+      <li>Üst menüden <b>Dosya &gt; Ayarlar</b> bölümüne girin.</li>
+      <li>Kolon ekleyin, her kolonun iç yerleşimini seçin ve kutu sayısını belirleyin.</li>
+      <li>“Ekran” sekmesinde her kutu için:
+        <ul>
+          <li><b>Normal</b>: Web adresi girin</li>
+          <li><b>YouTube</b>: YouTube linki/ID girin</li>
+          <li><b>RDP</b>: RDP adresi seçin/girin</li>
+          <li><b>Grid</b>: Kutunun ana ekranda görünüp görünmeyeceğini belirleyin</li>
+        </ul>
+      </li>
+      <li>“RDP” sekmesinde bağlantıları (adres, kullanıcı adı, şifre) yönetin ve <b>Grid</b> seçeneğiyle gösterimini kontrol edin.</li>
+      <li>Kaydedin; uygulama düzeni hemen güncellenir.</li>
+    </ol>
+
+    <h2>Kiosk / Tam Ekran</h2>
+    <ul>
+      <li>Üst menüdeki <b>Tam Ekran</b> butonu ile kiosk kullanımı için tam ekrana geçebilirsiniz.</li>
+      <li>Kiosk modundan çıkmak için <b>ESC</b> veya <b>F11</b> kullanın.</li>
+    </ul>
+
+    <h2>Ayarları Yedekleme</h2>
+    <p>Ayarlar ekranının altındaki:</p>
+    <ul>
+      <li><b>Dışa Aktar...</b> ile mevcut ayarları <code>.config</code> dosyasına kaydedebilirsiniz.</li>
+      <li><b>İçe Aktar...</b> ile daha önce kaydettiğiniz <code>.config</code> dosyasını yükleyebilirsiniz.</li>
+    </ul>
+
+    <h2>Lisans</h2>
+    <p>Bu proje <b>GNU GPL v2</b> lisansı ile dağıtılır. Kurulum sırasında lisans metni gösterilir.</p>
+  </div>
+</body>
+</html>
+
